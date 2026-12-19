@@ -18,17 +18,17 @@
   </a>
 </p>
 
-<p><em>先审计，后修改；先测量，再收敛。</em></p>
+<p><em>喵喵喵</em></p>
 
 </div>
 
 ## 关于我
 
-专注于 ARM64 设备的启动链研究、Android 设备树与内核移植，以及 UEFI / UniXNU bring-up。
+我是一名在校高中生，爱搞机，然后....没什么了qwq
 
-- 当前方向：Xiaomi Mi 8（dipper）与 vivo iQOO Z7i（PD2230）的 UEFI bring-up
-- 关注领域：UEFI、LK、Android Device Tree、Linux Kernel、MT6833、SDM845
-- 工作原则：最小修改、保留回退路径、在真实硬件上验证每一步启动状态
+- 当前正在进行时的项目：Xiaomi Mi 8（dipper）与 vivo iQOO Z7i（PD2230）的 UEFI bring-up
+- 未来将会进行的项目: iqooz7i的mainlinux及woa pe测试
+
 
 ## 当前项目
 
@@ -44,7 +44,7 @@
 ## 技术栈
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,bash,git,android" />
+  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,android" />
 </p>
 
 ## GitHub 数据
