@@ -65,6 +65,6 @@
 
 <div align="center">
 
-<sub>Measure first. Patch minimally. Verify on hardware.</sub>
+- 回来吧刺激战场😭是我骄傲的信仰😭
 
 </div>
